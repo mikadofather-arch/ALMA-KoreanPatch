@@ -1,6 +1,4 @@
-# ＡＬＭＡ～ずっとそばに…～ －Complete Edition－ 한글패치
-
-한글패치 표기 · **알마 ～계속 함께…～ 컴플리트 에디션** (ALMA)
+# ALMA ～계속 함께…～ Complete Edition 한글패치
 
 그저 KOTOKO의 노래를 쫓다가 발견한 게임.
 
